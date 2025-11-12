@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" role="img" aria-labelledby="title desc">
+  <title id="title">Retrato ilustrativo</title>
+  <desc id="desc">Ilustración futurista abstracta en tonos rosa y celeste</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff69b4" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#8bfffb" stop-opacity="0.85" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="400" height="520" fill="#0f1016" rx="40" />
+  <circle cx="200" cy="200" r="140" fill="url(#bg)" opacity="0.6" />
+  <circle cx="160" cy="220" r="110" fill="#11131f" opacity="0.85" />
+  <circle cx="240" cy="240" r="110" fill="#15192a" opacity="0.9" />
+  <path d="M130 320 C160 420 240 420 270 320" fill="#1c2237" opacity="0.95" />
+  <text x="200" y="470" font-family="'Orbitron', sans-serif" font-size="36" text-anchor="middle" fill="#8bfffb">Carli</text>
+</svg>

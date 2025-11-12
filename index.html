@@ -1,11 +1,396 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es" data-theme="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title data-i18n="pageTitle">Carli | Desarrolladora Web para emprendedores</title>
+    <meta name="description" content="Portafolio interactivo de Carli, desarrolladora web enfocada en crear sitios que generan confianza y resultados para emprendedores y pequeñas pymes." data-i18n-meta="metaDescription">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-    
+<!-- Header sticky con navegación principal y toggle de tema -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a href="#inicio" class="logo" aria-label="Inicio" data-i18n="logo">Carli</a>
+            <nav class="main-nav" aria-label="Navegación principal" data-i18n-aria-label="mainNavLabel">
+                <button class="nav-toggle" aria-expanded="false" aria-controls="primary-menu" aria-label="Abrir menú" data-i18n-aria-label="navToggleOpen">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul id="primary-menu" class="nav-list">
+                    <li><a href="#inicio" data-i18n="navInicio">Inicio</a></li>
+                    <li><a href="#para-quien" data-i18n="navParaQuien">Para quién es</a></li>
+                    <li><a href="#proyectos" data-i18n="navProyectos">Proyectos</a></li>
+                    <li><a href="#servicios" data-i18n="navServicios">Servicios</a></li>
+                    <li><a href="#proceso" data-i18n="navProceso">Proceso</a></li>
+                    <li><a href="#testimonios" data-i18n="navTestimonios">Testimonios</a></li>
+                    <li><a href="#faq" data-i18n="navFAQ">FAQ</a></li>
+                    <li><a href="#contacto" data-i18n="navContacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <div class="language-toggle" role="group" aria-label="Seleccionar idioma" data-i18n-aria-label="languageToggleLabel">
+                    <button class="language-btn active" type="button" data-lang="es" aria-pressed="true" data-i18n="languageEs" data-i18n-aria-label="languageEsLabel">ES</button>
+                    <span class="language-divider" aria-hidden="true">|</span>
+                    <button class="language-btn" type="button" data-lang="en" aria-pressed="false" data-i18n="languageEn" data-i18n-aria-label="languageEnLabel">EN</button>
+                </div>
+                <button class="theme-toggle" id="theme-toggle" aria-label="Cambiar modo de color" data-i18n-aria-label="themeToggleAria">
+                    <span class="theme-icon" aria-hidden="true"></span>
+                    <span class="theme-label"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero / Inicio con foco en beneficios -->
+        <section id="inicio" class="section hero" data-animate>
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <p class="eyebrow" data-i18n="heroEyebrow">Landing pages &amp; sitios listos para convertir</p>
+                    <h1 data-i18n="heroTitle">Tu negocio merece una web que trabaje por vos, incluso cuando dormís.</h1>
+                    <p class="lead" data-i18n="heroLead">Diseño y desarrollo páginas web pensadas para emprendedores, freelancers y pequeñas pymes que necesitan más consultas, reservas y confianza online.</p>
+                    <div class="hero-ctas">
+                        <a href="#contacto" class="btn btn-primary" data-i18n="heroPrimaryCta">Quiero mi web</a>
+                        <a href="#proyectos" class="btn btn-secondary" data-i18n="heroSecondaryCta">Ver proyectos</a>
+                    </div>
+                    <div class="hero-social-proof">
+                        <p data-i18n="heroSocialProof">Ya confiaron en mí proyectos de pastelerías, estudios creativos y consultoras independientes.</p>
+                        <div class="hero-tags" aria-label="Tipos de proyectos" data-i18n-aria-label="heroTagsLabel">
+                            <span data-i18n="heroTag1">Pastelería</span>
+                            <span data-i18n="heroTag2">Coaching</span>
+                            <span data-i18n="heroTag3">Educación</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="orbital"></div>
+                    <div class="glow-card">
+                        <p>HTML · CSS · JavaScript</p>
+                        <p data-i18n="heroGlow">Experiencias humanas, resultados medibles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Para quién es / no es -->
+        <section id="para-quien" class="section target-audience" data-animate>
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="audienceTitle">¿Es esta web para vos?</h2>
+                    <p data-i18n="audienceSubtitle">Una guía honesta para saber si este servicio encaja con tu negocio.</p>
+                </div>
+                <div class="audience-grid">
+                    <div class="audience-card">
+                        <h3 data-i18n="audienceYesTitle">Es para vos si...</h3>
+                        <ul>
+                            <li data-i18n="audienceYes1">Vendés por Instagram o WhatsApp y querés profesionalizar tu presencia.</li>
+                            <li data-i18n="audienceYes2">Preferís una web simple de mantener, sin depender de terceros.</li>
+                            <li data-i18n="audienceYes3">Buscás más consultas, reservas o pedidos online.</li>
+                            <li data-i18n="audienceYes4">Necesitás explicar claramente tus servicios y diferenciales.</li>
+                            <li data-i18n="audienceYes5">Valorás la comunicación clara durante el proceso.</li>
+                        </ul>
+                    </div>
+                    <div class="audience-card audience-card--warning">
+                        <h3 data-i18n="audienceNoTitle">No es para vos si...</h3>
+                        <ul>
+                            <li data-i18n="audienceNo1">Querés un e-commerce gigante con cientos de productos.</li>
+                            <li data-i18n="audienceNo2">Buscás algo sin personalización ni estrategia.</li>
+                            <li data-i18n="audienceNo3">No contás con tiempo para participar de las revisiones.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre mí -->
+        <section id="sobre-mi" class="section about" data-animate>
+            <div class="container about-content">
+                <div class="about-media">
+                    <img src="assets/CarlaPresentacion.jpg" alt="Foto de Carli" loading="lazy">
+                </div>
+                <div class="about-text">
+                    <h2 data-i18n="aboutTitle">Hola, soy Carli</h2>
+                    <p data-i18n="aboutParagraph1">Estudio Sistemas de Información y construyo sitios web a medida para emprendedores. Me encanta traducir ideas en experiencias digitales claras, con empatía y una comunicación que se siente humana y cercana.</p>
+                    <p data-i18n="aboutParagraph2">Creo en acompañar a cada cliente desde la escucha hasta la implementación, explicando cada paso y asegurando que la web quede lista para cumplir sus objetivos.</p>
+                    <div class="workflow">
+                        <h3 data-i18n="workflowTitle">Cómo trabajo</h3>
+                        <ol>
+                            <li data-i18n="workflow1">Escucha activa</li>
+                            <li data-i18n="workflow2">Planificación juntos</li>
+                            <li data-i18n="workflow3">Prototipo y feedback</li>
+                            <li data-i18n="workflow4">Desarrollo claro</li>
+                            <li data-i18n="workflow5">Entrega guiada</li>
+                            <li data-i18n="workflow6">Ajustes finales</li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyectos dinámicos -->
+        <section id="proyectos" class="section projects" data-animate>
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="projectsTitle">Proyectos que impulsan negocios reales</h2>
+                    <p data-i18n="projectsSubtitle">Cada web está pensada para una necesidad concreta. Filtrá para ver ejemplos según tu objetivo.</p>
+                </div>
+                <div class="filter-controls" role="group" aria-label="Filtrar proyectos" data-i18n-aria-label="filterLabel">
+                    <button class="filter-btn active" data-filter="all" data-i18n="filterAll">Todos</button>
+                    <button class="filter-btn" data-filter="landing" data-i18n="filterLanding">Landing Pages</button>
+                    <button class="filter-btn" data-filter="educational" data-i18n="filterEducational">Sitios educativos</button>
+                    <button class="filter-btn" data-filter="game" data-i18n="filterGame">Juegos web</button>
+                </div>
+                <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <!-- Servicios -->
+        <section id="servicios" class="section services" data-animate>
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="servicesTitle">Servicios pensados para emprendedores</h2>
+                    <p data-i18n="servicesSubtitle">Elegí el enfoque que mejor acompañe tus objetivos actuales.</p>
+                </div>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">💡</div>
+                        <h3 data-i18n="service1Title">Landing pages enfocadas</h3>
+                        <p data-i18n="service1Description">Diseños creados para captar leads desde redes sociales.</p>
+                        <span class="service-benefit" data-i18n="service1Benefit">+ Consultas directas desde Instagram</span>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">📱</div>
+                        <h3 data-i18n="service2Title">Webs responsivas</h3>
+                        <p data-i18n="service2Description">Experiencias rápidas y claras en celulares, tablets y desktop.</p>
+                        <span class="service-benefit" data-i18n="service2Benefit">Tu negocio listo para ver desde el celu</span>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">🛠️</div>
+                        <h3 data-i18n="service3Title">Mejora de sitios existentes</h3>
+                        <p data-i18n="service3Description">Optimización de velocidad, contenido y estructura para que tu web vuelva a convertir.</p>
+                        <span class="service-benefit" data-i18n="service3Benefit">+ Tiempo en tu agenda gracias a una web eficiente</span>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon" aria-hidden="true">🤖</div>
+                        <h3 data-i18n="service4Title">Integraciones inteligentes</h3>
+                        <p data-i18n="service4Description">Automatización básica con herramientas de IA y chatbots sencillos.</p>
+                        <span class="service-benefit" data-i18n="service4Benefit">Respuestas automáticas incluso fuera de horario</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proceso de trabajo -->
+        <section id="proceso" class="section process" data-animate>
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="processTitle">Así trabajamos juntos</h2>
+                    <p data-i18n="processSubtitle">Un proceso transparente, paso a paso, para que sepas qué esperar.</p>
+                </div>
+                <div class="timeline">
+                    <div class="timeline-step">
+                        <h3 data-i18n="processStep1Title">1. Conexión</h3>
+                        <p data-i18n="processStep1Text">Nos conocemos, revisamos objetivos y defino una propuesta honesta.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <h3 data-i18n="processStep2Title">2. Ruta clara</h3>
+                        <p data-i18n="processStep2Text">Organizo la información y definimos el contenido imprescindible.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <h3 data-i18n="processStep3Title">3. Prototipo comentado</h3>
+                        <p data-i18n="processStep3Text">Te muestro el diseño inicial y ajustamos juntas antes de desarrollar.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <h3 data-i18n="processStep4Title">4. Desarrollo y pruebas</h3>
+                        <p data-i18n="processStep4Text">Programo la web, optimizo velocidad y reviso cada detalle.</p>
+                    </div>
+                    <div class="timeline-step">
+                        <h3 data-i18n="processStep5Title">5. Lanzamiento guiado</h3>
+                        <p data-i18n="processStep5Text">Publicamos la web y te entrego un mini manual para que puedas actualizarla.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ¿Por qué trabajar conmigo? -->
+        <section class="section why-me" data-animate>
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="whyTitle">¿Por qué trabajar conmigo?</h2>
+                </div>
+                <div class="why-grid">
+                    <article class="why-card">
+                        <h3 data-i18n="why1Title">Formación técnica + visión humana</h3>
+                        <p data-i18n="why1Text">Combino mi carrera en Sistemas con proyectos reales que priorizan la experiencia del usuario.</p>
+                    </article>
+                    <article class="why-card">
+                        <h3 data-i18n="why2Title">Comunicación empática</h3>
+                        <p data-i18n="why2Text">Acompaño cada etapa con lenguaje claro y ejemplos, sin tecnicismos innecesarios.</p>
+                    </article>
+                    <article class="why-card">
+                        <h3 data-i18n="why3Title">Estrategia antes que adornos</h3>
+                        <p data-i18n="why3Text">No entrego solo una página bonita: diseño herramientas enfocadas en objetivos concretos.</p>
+                    </article>
+                    <article class="why-card">
+                        <h3 data-i18n="why4Title">Proceso colaborativo</h3>
+                        <p data-i18n="why4Text">Escucho tu visión, aporto ideas y construimos juntas para lograr impacto medible.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonios -->
+        <section id="testimonios" class="section testimonials" data-animate>
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="testimonialsTitle">Testimonios reales</h2>
+                    <p data-i18n="testimonialsSubtitle">Comentarios de quienes ya transformaron su presencia online.</p>
+                </div>
+                <div class="testimonials-grid">
+                    <figure class="testimonial-card">
+                        <blockquote data-i18n="testimonial1Quote">“Carli entendió mi negocio desde la primera llamada. La web nueva nos trajo reservas constantes para los talleres.”</blockquote>
+                        <figcaption data-i18n="testimonial1Author">— Flor, fundadora de Pastelería Alma</figcaption>
+                    </figure>
+                    <figure class="testimonial-card">
+                        <blockquote data-i18n="testimonial2Quote">“Trabajar con Carli fue como sumar una compañera al equipo. Nos guió en cada texto y la landing convirtió desde el día uno.”</blockquote>
+                        <figcaption data-i18n="testimonial2Author">— Diego, consultor independiente</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mini test interactivo -->
+        <section class="section quiz" id="quiz" data-animate>
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="quizTitle">¿Tu negocio está listo para tener web?</h2>
+                    <p data-i18n="quizSubtitle">Respondé el mini test y descubrí por dónde empezar.</p>
+                </div>
+                <form id="readiness-quiz" class="quiz-form">
+                    <div class="quiz-question">
+                        <h3 data-i18n="quizQ1">1. ¿Tenés claro qué servicio o producto querés destacar?</h3>
+                        <label><input type="radio" name="q1" value="2"><span data-i18n="quizQ1Opt1"> Sí, está definido</span></label>
+                        <label><input type="radio" name="q1" value="1"><span data-i18n="quizQ1Opt2"> Tengo dos opciones pero puedo elegir</span></label>
+                        <label><input type="radio" name="q1" value="0"><span data-i18n="quizQ1Opt3"> Todavía no, necesito ordenar ideas</span></label>
+                    </div>
+                    <div class="quiz-question">
+                        <h3 data-i18n="quizQ2">2. ¿Cómo están tus contenidos?</h3>
+                        <label><input type="radio" name="q2" value="2"><span data-i18n="quizQ2Opt1"> Listos: fotos, textos y testimonios</span></label>
+                        <label><input type="radio" name="q2" value="1"><span data-i18n="quizQ2Opt2"> Tengo algunos textos y fotos</span></label>
+                        <label><input type="radio" name="q2" value="0"><span data-i18n="quizQ2Opt3"> Casi nada preparado</span></label>
+                    </div>
+                    <div class="quiz-question">
+                        <h3 data-i18n="quizQ3">3. ¿Tenés objetivos claros para la web?</h3>
+                        <label><input type="radio" name="q3" value="2"><span data-i18n="quizQ3Opt1"> Sí: reservas, consultas o ventas</span></label>
+                        <label><input type="radio" name="q3" value="1"><span data-i18n="quizQ3Opt2"> Más visibilidad, aún sin métricas</span></label>
+                        <label><input type="radio" name="q3" value="0"><span data-i18n="quizQ3Opt3"> No estoy segura todavía</span></label>
+                    </div>
+                    <div class="quiz-question">
+                        <h3 data-i18n="quizQ4">4. ¿Podés dedicar al menos 2 horas por semana al proyecto?</h3>
+                        <label><input type="radio" name="q4" value="2"><span data-i18n="quizQ4Opt1"> Sí, me organizo</span></label>
+                        <label><input type="radio" name="q4" value="1"><span data-i18n="quizQ4Opt2"> Algunas semanas sí</span></label>
+                        <label><input type="radio" name="q4" value="0"><span data-i18n="quizQ4Opt3"> Se me complica mucho</span></label>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-i18n="quizSubmit">Ver resultado</button>
+                    <div id="quiz-result" class="quiz-result" role="status" aria-live="polite"></div>
+                </form>
+            </div>
+        </section>
+
+        <!-- Lead magnet -->
+        <section class="section lead-magnet" id="lead-magnet" data-animate>
+            <div class="container lead-inner">
+                <div class="lead-copy">
+                    <h2 data-i18n="leadTitle">Checklist gratis: 5 pasos para preparar tu negocio</h2>
+                    <p data-i18n="leadSubtitle">Descargá la guía y empezá a ordenar contenidos, fotos y objetivos antes de diseñar tu web.</p>
+                </div>
+                <form class="lead-form">
+                    <label for="lead-name" data-i18n="leadNameLabel">Nombre</label>
+                    <input type="text" id="lead-name" name="lead-name" placeholder="Tu nombre" data-i18n-placeholder="leadNamePlaceholder">
+                    <label for="lead-email" data-i18n="leadEmailLabel">Email</label>
+                    <input type="email" id="lead-email" name="lead-email" placeholder="hola@tuemprendimiento.com" data-i18n-placeholder="leadEmailPlaceholder">
+                    <button type="button" class="btn btn-secondary" data-i18n="leadButton">Quiero la checklist</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- FAQ con acordeón -->
+        <section id="faq" class="section faq" data-animate>
+            <div class="container">
+                <div class="section-head">
+                    <h2 data-i18n="faqTitle">Preguntas frecuentes</h2>
+                    <p data-i18n="faqSubtitle">Lo que más consultan emprendedores y pymes antes de trabajar conmigo.</p>
+                </div>
+                <div class="faq-list" id="faq-list">
+                    <article class="faq-item">
+                        <button class="faq-question" aria-expanded="false" data-i18n="faq1Question">¿Cuánto tardamos en tener la web lista?</button>
+                        <div class="faq-answer">
+                            <p data-i18n="faq1Answer">Dependiendo del alcance, entre 3 y 6 semanas. Planificamos juntas cada hito y agendamos las revisiones para avanzar sin sorpresas.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button class="faq-question" aria-expanded="false" data-i18n="faq2Question">¿Necesito tener hosting y dominio?</button>
+                        <div class="faq-answer">
+                            <p data-i18n="faq2Answer">Si ya tenés dominio y hosting, los usamos. Si no, te asesoro para elegir opciones accesibles y me ocupo de configurarlo con vos.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button class="faq-question" aria-expanded="false" data-i18n="faq3Question">¿Podré actualizar la web sola?</button>
+                        <div class="faq-answer">
+                            <p data-i18n="faq3Answer">Sí, te entrego un mini manual y una sesión grabada donde te muestro cómo editar textos, imágenes o sumar secciones nuevas.</p>
+                        </div>
+                    </article>
+                    <article class="faq-item">
+                        <button class="faq-question" aria-expanded="false" data-i18n="faq4Question">¿Trabajás con presupuestos ajustados?</button>
+                        <div class="faq-answer">
+                            <p data-i18n="faq4Answer">Diseño propuestas modulares para que inviertas según tu momento. Siempre priorizamos lo esencial para empezar a convertir.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="section contact" data-animate>
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <div class="section-head">
+                        <h2 data-i18n="contactTitle">Charlemos sobre tu web</h2>
+                        <p data-i18n="contactSubtitle">Contame qué necesitás y agendamos una llamada corta para definir próximos pasos.</p>
+                    </div>
+                    <ul class="contact-links">
+                        <li><a href="mailto:hola@carlidev.com">hola@carlidev.com</a></li>
+                        <li><a href="https://www.linkedin.com" target="_blank" rel="noreferrer">LinkedIn</a></li>
+                        <li><a href="https://github.com" target="_blank" rel="noreferrer">GitHub</a></li>
+                        <li><a class="btn btn-secondary" href="https://wa.me/5490000000000" target="_blank" rel="noreferrer" data-i18n="contactWhatsApp">Escribime por WhatsApp</a></li>
+                    </ul>
+                </div>
+                <form class="contact-form" id="contact-form" novalidate>
+                    <label for="name" data-i18n="contactNameLabel">Nombre</label>
+                    <input type="text" id="name" name="name" required placeholder="Tu nombre" data-i18n-placeholder="contactNamePlaceholder">
+                    <label for="email" data-i18n="contactEmailLabel">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com" data-i18n-placeholder="contactEmailPlaceholder">
+                    <label for="message" data-i18n="contactMessageLabel">Mensaje</label>
+                    <textarea id="message" name="message" rows="4" required placeholder="Contame sobre tu proyecto" data-i18n-placeholder="contactMessagePlaceholder"></textarea>
+                    <button type="submit" class="btn btn-primary" data-i18n="contactSubmit">Enviar mensaje</button>
+                    <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="current-year"></span> <span data-i18n="footerText">Carli. Diseñado para emprendedores que quieren webs con propósito.</span></p>
+            <a href="#top" class="back-to-top" data-i18n="backToTop">Volver arriba</a>
+        </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
 </body>
 </html>
